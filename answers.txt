@@ -1,0 +1,25 @@
+the linker : after the complier translates c code into object code ,
+the linker takes one or more object files and combines them into a single exe
+
+the loader : when you execute a program . the os's loader copies the executable
+file from disk to memory
+
+c code explanation :
+
+process_creation : 
+this program shows process creation using the fork() , after the fork , it splits the proc. into 2 concurent proc. ,
+When pid equals 0, the block executes inside the newly created child process and prints its PID using getpid()
+When pid is greater than 0, the block executes inside the parent process and prints the parent's PID
+When pid is negative, fork() failed to create a new process and prints an error message
+
+file1.c and file2.c :
+it shows multi file compillation and linking ,
+file1.c defines the hello() function, while file2.c declares the hello() and calls it inside main()
+
+simple_program:
+this program prints a single line of text using printf() from stdio.h ,
+running ldd on this executable lists the dynamic shared libraries
+
+make file : 
+it automates the compillation of the .c programs withe a single make command ,
+—all builds all three executables at once, each rule compiles its .c files with gcc, and clean deletes the compiled executables using rm -f
